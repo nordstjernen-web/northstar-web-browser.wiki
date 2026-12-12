@@ -86,7 +86,7 @@ apk add xfce4 xfce4-terminal lightdm-gtk-greeter dbus elogind polkit-elogind \
 rc-update add dbus && rc-update add elogind && rc-update add lightdm
 ```
 
-Install `font-noto` or another broad font set; with only DejaVu many pages show missing glyphs.
+Install `font-noto` or another broad font set; with only DejaVu many pages show missing glyphs. Chinese, Japanese and Korean text needs `font-noto-cjk` as well, and emoji need `font-noto-emoji`; without them those characters show as empty boxes.
 
 ### In VirtualBox
 
