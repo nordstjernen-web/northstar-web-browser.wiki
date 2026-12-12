@@ -1,8 +1,11 @@
 Northstar Web Browser builds and runs on [Alpine Linux](https://alpinelinux.org/). This page collects the background: packaging status, how to build it yourself, and what is specific to Alpine and musl.
 
-## Screenshot
+## Screenshots
 Northstar browser running on Alpine Linux:
 <img width="1278"  alt="image" src="https://github.com/user-attachments/assets/fa363cee-4fb9-4cab-9635-a1966f064a20" />
+
+<img width="1281"  alt="image" src="https://github.com/user-attachments/assets/a6fc36ee-2169-433a-85cc-ffdd7e972af6" />
+
 
 ## Background
 
